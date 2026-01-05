@@ -1,0 +1,20 @@
+{
+  "name": "Serial Butt Sniffer",
+  "description": "Always sniffing out opportunities! First Base activity within 91-180 days of mainnet launch.",
+  "image": "ipfs://YOUR_IPFS_HASH/3.png",
+  "external_url": "https://earlybase.app",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Serial Butt Sniffer"
+    },
+    {
+      "trait_type": "Days Range",
+      "value": "91-180"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

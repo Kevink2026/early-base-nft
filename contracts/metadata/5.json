@@ -1,0 +1,20 @@
+{
+  "name": "Chillhouse Staker",
+  "description": "Better late than never! First Base activity 361+ days after mainnet launch.",
+  "image": "ipfs://YOUR_IPFS_HASH/5.png",
+  "external_url": "https://earlybase.app",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Chillhouse Staker"
+    },
+    {
+      "trait_type": "Days Range",
+      "value": "361+"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

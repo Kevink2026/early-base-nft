@@ -1,0 +1,20 @@
+{
+  "name": "Part-time Amazon Driver",
+  "description": "Delivering value, one tx at a time! First Base activity within 181-360 days of mainnet launch.",
+  "image": "ipfs://YOUR_IPFS_HASH/4.png",
+  "external_url": "https://earlybase.app",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Part-time Amazon Driver"
+    },
+    {
+      "trait_type": "Days Range",
+      "value": "181-360"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}
